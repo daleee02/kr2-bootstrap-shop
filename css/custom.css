@@ -9,8 +9,15 @@ body {
 .placeholder-image {
   min-height: 320px;
 }
-
+/*
 .card-img-top {
   height: 180px;
   object-fit: cover;
+}
+*/
+
+.card-img-top {
+  height: 250px; 
+  object-fit: contain;
+  background-color: #ffffff;
 }
